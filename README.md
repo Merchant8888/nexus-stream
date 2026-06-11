@@ -8,7 +8,7 @@
 
 NexusStream is a gas-optimized Web3 protocol where clients deposit funds that **stream per second** to developers. Funds only unlock while milestones are active, and clients retain the ability to pause streams on missed deadlines.
 
-**🌐 Live DApp:** [YOUR_VERCEL_LINK_HERE](https://your-vercel-link.vercel.app)  
+**🌐 Live DApp:** https://nexus-stream-pdjt.vercel.app/  
 **📜 Contract (Sepolia):** [`0x1d0A3B3175a9a399D7Dc28Ea656EA2d5E3483EF8`](https://sepolia.etherscan.io/address/0x1d0A3B3175a9a399D7Dc28Ea656EA2d5E3483EF8)
 
 ---
